@@ -9,6 +9,7 @@ A Next.js portfolio starter with a dark brutalist visual system, lime/orange acc
 3. Run `npm install`.
 4. Run `npm run dev`.
 5. Visit http://localhost:3000.
+6. https://github.com/divyanshusengar33/Portfolio
 
 ## Personalize before publishing
 
@@ -27,5 +28,6 @@ A Next.js portfolio starter with a dark brutalist visual system, lime/orange acc
 - Responsive layout and reduced-motion support
 
 ## Notes
+live link = https://portfolio-ten-alpha-z6tro3ckh6.vercel.app/
 
 The neural-network scene is a visual portfolio element, not a trained machine-learning model. The brain illustration is a CSS concept visualization. Live GitHub API data and an actual model inference playground can be added as later milestones.
